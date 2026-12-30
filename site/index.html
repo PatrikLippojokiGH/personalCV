@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Patrik Lippojoki, data center IT technician in Lahti, Finland, with a background in software development and professional kitchens.">
+  <title>Patrik Lippojoki, CV</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Antonio:wght@600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="home"></div>
+
+  <header class="topbar">
+    <nav class="bar" aria-label="Sections">
+      <!-- Photos: put files in site/images/ and replace a placeholder div with
+           <img class="same-classes" src="images/name.jpg" alt="describe it"> -->
+      <div class="avatar placeholder">PL</div>
+      <a href="#home">Home</a>
+      <a href="#journey">Journey</a>
+      <a href="#skills">Skills</a>
+      <a href="#updates">Updates</a>
+      <a href="#about">About</a>
+      <a class="contact-button" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="hero-name">Patrik Lippojoki <span class="dot" aria-hidden="true"></span></div>
+        <h1 class="big">Data center<span class="visually-hidden"> technician</span></h1>
+      </div>
+      <div class="portrait-wrap">
+        <div class="portrait placeholder">Your photo</div>
+        <div class="hi" aria-hidden="true">Hi</div>
+      </div>
+      <div class="hero-right">
+        <div class="big" aria-hidden="true">Technician</div>
+        <p>I'm based in Lahti, Finland, and work at Nebius, where I build, cable and troubleshoot GPU servers. I'm also finishing an M.Sc. in Software Engineering at the University of Jyväskylä. Before tech I spent over ten years as a chef, which taught me to stay calm and careful when it gets busy.</p>
+      </div>
+    </section>
+
+    <div class="content">
+      <section id="journey" class="journey">
+        <h2>Three paths, side by side</h2>
+        <p class="muted">Newest on the left. They overlapped, so select one to read that chapter.</p>
+        <div class="timeline">
+          <div class="timeline-inner">
+            <a href="#dc"><span class="label">Data center</span><span class="track"><span class="span span-dc">now</span></span></a>
+            <a href="#code"><span class="label">Software</span><span class="track"><span class="span span-code">University, to 2027</span></span></a>
+            <a href="#kitchen"><span class="label">Kitchen</span><span class="track"><span class="span span-kitchen">2015 – 2026</span></span></a>
+            <!-- TODO: confirm the university start year and adjust .span-code in styles.css -->
+            <div class="axis" aria-hidden="true">
+              <span style="left:8%">2027</span><span style="left:31%">2024</span><span style="left:54%">2021</span><span style="left:77%">2018</span><span style="right:0">2015</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="dc" class="chapter chapter-dc">
+        <div class="chapter-title">
+          <div class="kicker">Now · since 2026</div>
+          <h2>Data center</h2>
+        </div>
+        <div class="chapter-body">
+          <p><strong>Data Center IT Technician</strong>, Early Talent Program, Nebius, Mäntsälä</p>
+          <ul>
+            <li>Build out racks for GPU clusters: switches, fiber, InfiniBand and power cabling</li>
+            <li>Diagnose and fix GPU, memory, storage and network faults on production servers</li>
+            <li>Handle GPU testing and the repair and return workflow</li>
+            <li>Built a Python tool that colleagues used for large-scale secure drive erasure</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="code" class="chapter chapter-code">
+        <div class="chapter-title">
+          <div class="kicker">Alongside · University</div>
+          <h2>Software</h2>
+        </div>
+        <div class="chapter-body">
+          <p>Mathematical Information Technology at the University of Jyväskylä: B.Sc. 2023, M.Sc. in Software Engineering expected 2027, thesis on technical debt.</p>
+          <div class="projects">
+            <article class="card">
+              <h3>VS Code plugin for TIM</h3>
+              <p>Submitting coding assignments from the editor, for the University of Jyväskylä. I designed a TreeView and fixed bugs in a large inherited codebase. Grade 5/5.</p>
+              <p class="tags">TypeScript · Python · Svelte</p>
+            </article>
+            <article class="card">
+              <h3>Map app for fishermen</h3>
+              <p>Android app built in a team of four. I was responsible for the UI and the database.</p>
+              <p class="tags">Java · SQLite · OpenStreetMap</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="kitchen" class="chapter chapter-kitchen">
+        <div class="chapter-title">
+          <div class="kicker">Where it started · 2015 – 2026</div>
+          <h2>The kitchen</h2>
+        </div>
+        <div class="chapter-body">
+          <p>Where I learned to stay calm in a rush, work in a team and care about details.</p>
+          <p class="role"><strong>Chef</strong>, Restaurant Roux · 2024 – 2026</p>
+          <p class="role"><strong>Chef</strong>, Restaurant Cielo · 2023 – 2024</p>
+          <details>
+            <summary>Earlier roles and training</summary>
+            <p>Chef, Osuuskauppa Keskimaa · 2021 – 2022</p>
+            <p>Chef, Osuuskauppa Hämeenmaa · 2017 – 2020</p>
+            <p>Platoon leader, Staff Sergeant, military service · 2016</p>
+            <p>Chef, ABC Padasjoki · 2015</p>
+            <p>Chef qualification and matriculation exam, Salpaus · 2015</p>
+          </details>
+        </div>
+      </section>
+
+      <section id="skills" class="block">
+        <h2>Skills, and where I've used them</h2>
+        <p class="muted">Concrete examples instead of percentage bars.</p>
+        <div class="skills">
+          <div class="card">
+            <h3>Server hardware</h3>
+            <p><strong>Fault isolation.</strong> Narrowing down memory faults by swapping parts one at a time, with IPMI/BMC logs.</p>
+            <p><strong>Component swaps.</strong> GPUs, memory modules, drives and whole hosts.</p>
+            <p><strong>Rack work.</strong> New build-outs and decommissioning.</p>
+          </div>
+          <div class="card">
+            <h3>Networking</h3>
+            <p><strong>Fiber.</strong> Installing and cleaning LC and MPO connections.</p>
+            <p><strong>InfiniBand.</strong> Tracing link errors across the path with reseats, transceiver and NIC swaps.</p>
+            <p><strong>Monitoring.</strong> Watching error rates in Grafana until a link is healthy.</p>
+          </div>
+          <div class="card">
+            <h3>Software</h3>
+            <p><strong>Python.</strong> A command-line tool that joins monitoring and inventory data, used by 5–10 colleagues.</p>
+            <p><strong>TypeScript and Svelte.</strong> VS Code extension development.</p>
+            <p><strong>Java and SQLite.</strong> Android UI and local database.</p>
+          </div>
+          <div class="card">
+            <h3>Ways of working</h3>
+            <p><strong>Pressure.</strong> Shift work, on-call and 10+ years of busy kitchens.</p>
+            <p><strong>Documentation.</strong> Ticket notes and inventory kept complete and traceable.</p>
+            <p><strong>Tools.</strong> Linux CLI, Jira, NetBox, AI tools.</p>
+          </div>
+        </div>
+        <p class="muted languages">Languages: Finnish (native), English (excellent), Swedish (good). Category B driving license.</p>
+      </section>
+
+      <section id="updates" class="block">
+        <h2>Updates</h2>
+        <!-- Newest first. Copy one <article> to add an update. -->
+        <article class="update">
+          <div class="when">August 2026</div>
+          <div class="what"><strong>Joined Nebius</strong><br>Started as a data center IT technician in the Early Talent Program.</div>
+        </article>
+        <article class="update">
+          <div class="when">December 2023</div>
+          <div class="what"><strong>Finished my B.Sc.</strong><br>Mathematical Information Technology, University of Jyväskylä.</div>
+        </article>
+      </section>
+
+      <section id="about" class="block">
+        <h2>About me</h2>
+        <!-- TODO: replace with your own words -->
+        <p class="about-text">[Why you changed direction, what you enjoy about the work and what you do outside it.]</p>
+        <div class="gallery">
+          <div class="photo placeholder">Kitchen photo</div>
+          <div class="photo placeholder">Project photo</div>
+          <div class="photo placeholder">Something you love</div>
+        </div>
+      </section>
+
+      <footer id="contact" class="block">
+        <h2>Say hello</h2>
+        <div class="links">
+          <a href="mailto:patu_lippojoki@hotmail.com">patu_lippojoki@hotmail.com</a>
+          <a href="https://github.com/PatrikLippojokiGH">GitHub</a>
+        </div>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
